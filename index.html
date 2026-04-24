@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KoraBooker</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif;}
+
+body{
+  color:#fff;
+  background:#000;
+}
+
+/* 배경 */
+.hero{
+  height:100vh;
+  background:url("bg.jpg") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+/* 어둡게 오버레이 */
+.overlay{
+  background:rgba(0,0,0,0.6);
+  padding:40px;
+  border-radius:12px;
+}
+
+/* 로고 */
+.logo{
+  width:120px;
+  margin-bottom:20px;
+}
+
+/* 제목 */
+h1{
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+/* 설명 */
+p{
+  font-size:15px;
+  line-height:1.6;
+  margin-bottom:20px;
+}
+
+/* 버튼 */
+.btns{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:12px 20px;
+  border-radius:8px;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.primary{
+  background:#ff5a5a;
+  color:#fff;
+}
+
+.secondary{
+  border:1px solid #fff;
+  color:#fff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="overlay">
+
+    <img src="logo.png" class="logo">
+
+    <h1>Kora Booker Concierge</h1>
+
+    <p>
+      Support for reservations in Korea for international travelers.<br>
+      We handle phone, payment, and communication for you.
+    </p>
+
+    <div class="btns">
+      <a href="https://wa.me/821064898047" class="btn primary">📅 Reservation</a>
+      <a href="https://www.paypal.com/invoice/p/#LJ6GHCSBLJ4M9EM7" class="btn secondary">💳 Pay</a>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
